@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservas | Canoa & Sabor</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cor-fundo: #faf9f6;
+      --cor-dourado: #c4a35a;
+      --cor-texto: #333;
+      --cor-claro: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--cor-dourado);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: var(--cor-texto);
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0%;
+      height: 2px;
+      background: var(--cor-dourado);
+      transition: width 0.3s ease;
+      margin-top: 5px;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: var(--cor-dourado);
+      margin-bottom: 1rem;
+    }
+
+    section p {
+      font-size: 1.05rem;
+      color: #555;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: 0 auto 2rem auto;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.02);
+    }
+
+    .botao-reservar {
+      display: inline-block;
+      background-color: var(--cor-dourado);
+      color: white;
+      padding: 15px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: background 0.3s ease;
+    }
+
+    .botao-reservar:hover {
+      background-color: #a88f45;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: var(--cor-claro);
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Canoa & Sabor</h1>
+    <nav>
+        <a href="html1.html">Home</a>
+        <a href="hmtl2.html">Cardápio</a>
+        <a href="html3.html">Sobre Nós</a>
+        <a href="html4.html">Reservas</a>
+        <a href="html5.html">Contato</a>
+      </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Reserve uma Experiência Inesquecível</h2>
+      <p>
+        Em frente ao mar, com uma vista privilegiada e gastronomia sofisticada, o Canoa & Sabor oferece o cenário perfeito para celebrações, jantares românticos e momentos especiais.
+        <br><br>
+        Garanta sua mesa com antecedência e desfrute do melhor da culinária litorânea com conforto, exclusividade e um serviço impecável.
+      </p>
+    </section>
+
+    <section class="galeria">
+      <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80" alt="Restaurante sofisticado com vista para o mar">
+      <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed32?auto=format&fit=crop&w=800&q=80" alt="Mesa refinada posta ao pôr do sol">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Prato elegante e decorado">
+    </section>
+
+    <section>
+      <a class="botao-reservar" href="mailto:reservas@canoaesabor.com">Fazer Reserva</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Canoa & Sabor – Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

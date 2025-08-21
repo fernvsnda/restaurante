@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre Nós | Canoa & Sabor</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cor-fundo: #faf9f6;
+      --cor-dourado: #c4a35a;
+      --cor-texto: #333;
+      --cor-claro: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--cor-dourado);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: var(--cor-texto);
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0%;
+      height: 2px;
+      background: var(--cor-dourado);
+      transition: width 0.3s ease;
+      margin-top: 5px;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      color: var(--cor-dourado);
+      margin-bottom: 1rem;
+    }
+
+    section p {
+      font-size: 1.05rem;
+      color: #555;
+      margin-bottom: 1rem;
+      text-align: justify;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: var(--cor-claro);
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Canoa & Sabor</h1>
+    <nav>
+        <a href="html1.html">Home</a>
+        <a href="hmtl2.html">Cardápio</a>
+        <a href="html3.html">Sobre Nós</a>
+        <a href="html4.html">Reservas</a>
+        <a href="html5.html">Contato</a>
+      </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Nossa História</h2>
+      <p>Fundado em 2012 à beira-mar, o Canoa & Sabor nasceu da paixão pela culinária artesanal e pela atmosfera acolhedora do litoral brasileiro. Unimos tradição, ingredientes frescos e um toque contemporâneo para criar experiências inesquecíveis à mesa.</p>
+    </section>
+
+    <section>
+      <h2>Nosso Propósito</h2>
+      <p>Mais do que um restaurante, somos um espaço de celebração à boa comida, ao bom gosto e ao bem viver. Cada detalhe – do atendimento aos pratos servidos – é pensado com carinho e dedicação.</p>
+    </section>
+
+    <section>
+      <h2>Ambiente</h2>
+      <p>Nosso espaço mistura o rústico sofisticado com a leveza da brisa do mar. Ambientes internos climatizados e um deck externo com vista para o pôr do sol completam o charme da sua experiência.</p>
+    </section>
+
+    <section>
+      <h2>Equipe</h2>
+      <p>Nossa equipe é formada por profissionais apaixonados pela gastronomia e hospitalidade. Da cozinha ao salão, todos estão comprometidos em proporcionar momentos memoráveis para você e sua família.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Canoa & Sabor – Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

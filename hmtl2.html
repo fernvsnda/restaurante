@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cardápio | Canoa & Sabor</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cor-fundo: #faf9f6;
+      --cor-dourado: #c4a35a;
+      --cor-texto: #333;
+      --cor-claro: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--cor-dourado);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: var(--cor-texto);
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0%;
+      height: 2px;
+      background: var(--cor-dourado);
+      transition: width 0.3s ease;
+      margin-top: 5px;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .secao {
+      margin-bottom: 3rem;
+    }
+
+    .secao h2 {
+      font-size: 1.8rem;
+      color: var(--cor-dourado);
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .prato {
+      margin-bottom: 1.5rem;
+    }
+
+    .prato h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .prato p {
+      font-size: 0.95rem;
+      color: #666;
+      margin-top: 0.3rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: var(--cor-claro);
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Canoa & Sabor</h1>
+    <nav>
+        <a href="html1.html">Home</a>
+        <a href="hmtl2.html">Cardápio</a>
+        <a href="html3.html">Sobre Nós</a>
+        <a href="html4.html">Reservas</a>
+        <a href="html5.html">Contato</a>
+      </nav>
+  </header>
+
+  <main>
+    <div class="secao">
+      <h2>Entradas</h2>
+
+      <div class="prato">
+        <h3>Bruschetta de Camarão <span>R$ 38</span></h3>
+        <p>Pão artesanal, camarões salteados, ervas frescas e limão siciliano.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Carpaccio de Polvo <span>R$ 42</span></h3>
+        <p>Fatias finas de polvo ao molho cítrico com flor de sal e azeite trufado.</p>
+      </div>
+    </div>
+
+    <div class="secao">
+      <h2>Pratos Principais</h2>
+
+      <div class="prato">
+        <h3>Risoto de Frutos do Mar <span>R$ 76</span></h3>
+        <p>Arroz arbório cremoso com lula, polvo, camarões e leve toque de vinho branco.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Filé de Robalo ao Molho de Maracujá <span>R$ 68</span></h3>
+        <p>Acompanhado de purê de batata baroa e legumes na manteiga.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Moqueca Capixaba <span>R$ 89</span></h3>
+        <p>Peixe branco cozido com tomate, pimentão, cebola e coentro, servido com arroz e pirão.</p>
+      </div>
+    </div>
+
+    <div class="secao">
+      <h2>Sobremesas</h2>
+
+      <div class="prato">
+        <h3>Torta de Limão Siciliano <span>R$ 24</span></h3>
+        <p>Com base crocante, recheio suave e merengue tostado.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Mousse de Chocolate Belga <span>R$ 28</span></h3>
+        <p>70% cacau, finalizado com raspas de chocolate branco e flor de sal.</p>
+      </div>
+    </div>
+
+    <div class="secao">
+      <h2>Bebidas</h2>
+
+      <div class="prato">
+        <h3>Suco Natural da Estação <span>R$ 12</span></h3>
+        <p>Servido gelado. Escolha entre: manga, abacaxi, maracujá, limão ou melancia.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Caipirinha Premium <span>R$ 22</span></h3>
+        <p>Feita com cachaça artesanal, frutas frescas e açúcar demerara.</p>
+      </div>
+
+      <div class="prato">
+        <h3>Vinho Branco Chileno (taça) <span>R$ 26</span></h3>
+        <p>Ideal para harmonizar com pratos leves e frutos do mar.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Canoa & Sabor – Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

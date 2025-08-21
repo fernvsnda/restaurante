@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Canoa & Sabor</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cor-fundo: #faf9f6;
+      --cor-dourado: #c4a35a;
+      --cor-texto: #333;
+      --cor-cortina: #ede7dc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+    }
+
+    /* CORTINA */
+    .cortina {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 999;
+      background-color: var(--cor-cortina);
+      display: flex;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .cortina-esquerda,
+    .cortina-direita {
+      width: 50%;
+      height: 100%;
+      background-color: var(--cor-cortina);
+      transition: transform 1.5s ease;
+    }
+
+    .cortina.abrir .cortina-esquerda {
+      transform: translateX(-100%);
+    }
+
+    .cortina.abrir .cortina-direita {
+      transform: translateX(100%);
+    }
+
+    #abrirCortina {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: var(--cor-dourado);
+      color: white;
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.1em;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      letter-spacing: 1px;
+    }
+
+    #abrirCortina:hover {
+      background-color: #a88f45;
+    }
+
+    /* CONTEÚDO */
+    .conteudo {
+      display: none;
+      animation: fadeIn 2s ease;
+    }
+
+    .conteudo.mostrar {
+      display: block;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--cor-dourado);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: var(--cor-texto);
+      font-weight: 600;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0%;
+      height: 2px;
+      background: var(--cor-dourado);
+      transition: width 0.3s ease;
+      margin-top: 5px;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .hero img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-top: 2rem;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #f5f5f5;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+
+    /* ANIMAÇÕES */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- CORTINA -->
+  <div class="cortina" id="cortina">
+    <div class="cortina-esquerda"></div>
+    <div class="cortina-direita"></div>
+    <button id="abrirCortina">Entrar no site</button>
+  </div>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="conteudo" id="conteudo">
+    <header>
+      <h1>Canoa & Sabor</h1>
+      <nav>
+        <a href="html1.html">Home</a>
+        <a href="hmtl2.html">Cardápio</a>
+        <a href="html3.html">Sobre Nós</a>
+        <a href="html4.html">Reservas</a>
+        <a href="html5.html">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80" alt="Mesa com comida refinada">
+        <h2>Gastronomia com alma e sabor à beira-mar</h2>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Canoa & Sabor – Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <!-- SCRIPT DA CORTINA -->
+  <script>
+    const botao = document.getElementById('abrirCortina');
+    const cortina = document.getElementById('cortina');
+    const conteudo = document.getElementById('conteudo');
+
+    botao.addEventListener('click', () => {
+      cortina.classList.add('abrir');
+      setTimeout(() => {
+        cortina.style.display = 'none';
+        conteudo.classList.add('mostrar');
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
